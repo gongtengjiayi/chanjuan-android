@@ -1,0 +1,77 @@
+2026-12-22T19:32:58.151+08:00   INFO 20048 --- [           main] com.chanyuan.ChanyuanApplication         : Starting ChanyuanApplication v1.0.0 using Java 17.0.11 with PID 20048 (D:\GitHub\chanjuan\target\chanyuan.jar started by MSI-NB in D:\GitHub\chanjuan-android)
+2026-12-22T19:32:58.156+08:00   INFO 20048 --- [           main] com.chanyuan.ChanyuanApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-22T19:32:59.755+08:00   INFO 20048 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-12-22T19:32:59.768+08:00   INFO 20048 --- [           main] o.a.coyote.http11.Http11NioProtocol      : Initializing ProtocolHandler ["http-nio-0.0.0.0-8090"]
+2026-12-22T19:32:59.774+08:00   INFO 20048 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-22T19:32:59.774+08:00   INFO 20048 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-12-22T19:32:59.830+08:00   INFO 20048 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-22T19:32:59.830+08:00   INFO 20048 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1570 ms
+2026-12-22T19:32:59.990+08:00   INFO 20048 --- [           main] com.chanyuan.service.RoomCodeRegistry    : 已载入房间号分配表（2 个）：D:\Android\test-server\server-data\room-codes.json
+2026-12-22T19:33:00.001+08:00   INFO 20048 --- [           main] com.chanyuan.service.MusicLibrary        : 发现新房间：夜航（0001）
+2026-12-22T19:33:00.032+08:00   INFO 20048 --- [           main] com.chanyuan.service.MusicLibrary        : 发现新房间：晨光（0002）
+2026-12-22T19:33:00.047+08:00   INFO 20048 --- [           main] com.chanyuan.service.MusicLibrary        : 曲库已扫描：2 个房间，6 首歌曲，扫描间隔 30000 ms（根目录 D:\Android\test-server\music）
+2026-12-22T19:33:00.188+08:00   INFO 20048 --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-22T19:33:00.548+08:00   INFO 20048 --- [           main] o.a.coyote.http11.Http11NioProtocol      : Starting ProtocolHandler ["http-nio-0.0.0.0-8090"]
+2026-12-22T19:33:00.628+08:00   INFO 20048 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2026-12-22T19:33:00.673+08:00   INFO 20048 --- [           main] com.chanyuan.ChanyuanApplication         : Started ChanyuanApplication in 3.419 seconds (process running for 4.156)
+2026-12-22T19:33:00.685+08:00   INFO 20048 --- [           main] com.chanyuan.ChanyuanApplication         : 婵娟已就绪：端口 8090，曲库 D:/Android/test-server/music，房间菜单口令 0924
+2026-12-22T19:33:01.010+08:00   INFO 20048 --- [0.0-8090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-22T19:33:01.011+08:00   INFO 20048 --- [0.0-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-22T19:33:01.013+08:00   INFO 20048 --- [0.0-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-22T19:35:43.157+08:00   INFO 20048 --- [0.0-8090-exec-3] com.chanyuan.service.RealtimeHub         : 验收探针 加入房间 0001（1 人）
+2026-12-22T19:35:43.483+08:00   INFO 20048 --- [0.0-8090-exec-4] com.chanyuan.service.RealtimeHub         : 验收探针 离开房间 夜航（0 人）
+2026-12-22T19:35:43.853+08:00   INFO 20048 --- [0.0-8090-exec-6] com.chanyuan.service.RealtimeHub         : 验收探针 加入房间 0001（1 人）
+2026-12-22T19:35:44.260+08:00   INFO 20048 --- [0.0-8090-exec-8] com.chanyuan.service.RealtimeHub         : 验收探针 离开房间 夜航（0 人）
+2026-12-22T19:37:04.748+08:00   INFO 20048 --- [0.0-8090-exec-1] com.chanyuan.service.RealtimeHub         : QA_v13 加入房间 0001（1 人）
+2026-12-22T19:38:17.477+08:00   INFO 20048 --- [0.0-8090-exec-8] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:38:17.824+08:00   INFO 20048 --- [0.0-8090-exec-9] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:38:45.745+08:00   INFO 20048 --- [0.0-8090-exec-5] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:38:46.087+08:00   INFO 20048 --- [0.0-8090-exec-6] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:39:00.635+08:00   INFO 20048 --- [0.0-8090-exec-7] com.chanyuan.service.RealtimeHub         : QA_v13 离开房间 夜航（0 人）
+2026-12-22T19:39:17.690+08:00   INFO 20048 --- [0.0-8090-exec-4] com.chanyuan.service.RealtimeHub         : QA_v13 加入房间 0001（1 人）
+2026-12-22T19:39:32.406+08:00   INFO 20048 --- [0.0-8090-exec-2] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:39:32.730+08:00   INFO 20048 --- [0.0-8090-exec-4] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:40:10.158+08:00   INFO 20048 --- [0.0-8090-exec-2] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:40:10.479+08:00   INFO 20048 --- [0.0-8090-exec-4] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:40:20.134+08:00   INFO 20048 --- [0.0-8090-exec-8] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:40:20.450+08:00   INFO 20048 --- [0.0-8090-exec-7] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:40:35.596+08:00   INFO 20048 --- [0.0-8090-exec-4] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:40:35.939+08:00   INFO 20048 --- [0.0-8090-exec-3] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:40:51.342+08:00   INFO 20048 --- [0.0-8090-exec-7] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:40:51.587+08:00   INFO 20048 --- [0.0-8090-exec-9] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:40:52.974+08:00   INFO 20048 --- [0.0-8090-exec-5] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:40:53.228+08:00   INFO 20048 --- [0.0-8090-exec-6] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:41:12.431+08:00   INFO 20048 --- [0.0-8090-exec-1] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:41:12.674+08:00   INFO 20048 --- [0.0-8090-exec-4] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:41:18.204+08:00   INFO 20048 --- [0.0-8090-exec-3] com.chanyuan.service.RealtimeHub         : 验收探针 加入房间 0001（2 人）
+2026-12-22T19:41:18.358+08:00   INFO 20048 --- [0.0-8090-exec-5] com.chanyuan.service.RealtimeHub         : 验收探针 离开房间 夜航（1 人）
+2026-12-22T19:41:23.540+08:00   INFO 20048 --- [0.0-8090-exec-9] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:41:23.745+08:00   INFO 20048 --- [.0-8090-exec-10] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:41:23.857+08:00   INFO 20048 --- [0.0-8090-exec-4] com.chanyuan.service.RealtimeHub         : 验收探针 加入房间 0001（2 人）
+2026-12-22T19:41:24.163+08:00   INFO 20048 --- [0.0-8090-exec-5] com.chanyuan.service.RealtimeHub         : 验收探针 离开房间 夜航（1 人）
+2026-12-22T19:41:27.106+08:00   INFO 20048 --- [0.0-8090-exec-9] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:41:27.363+08:00   INFO 20048 --- [.0-8090-exec-10] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:41:27.438+08:00   INFO 20048 --- [0.0-8090-exec-4] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:41:27.688+08:00   INFO 20048 --- [0.0-8090-exec-2] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:41:38.416+08:00   INFO 20048 --- [0.0-8090-exec-5] com.chanyuan.service.RealtimeHub         : QA_v13 离开房间 夜航（0 人）
+2026-12-22T19:41:42.983+08:00   INFO 20048 --- [0.0-8090-exec-1] com.chanyuan.service.RealtimeHub         : QA_v13 加入房间 0001（1 人）
+2026-12-22T19:42:18.732+08:00   INFO 20048 --- [.0-8090-exec-10] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:42:19.038+08:00   INFO 20048 --- [0.0-8090-exec-1] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:42:34.647+08:00   INFO 20048 --- [0.0-8090-exec-5] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:42:34.892+08:00   INFO 20048 --- [0.0-8090-exec-6] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:42:36.644+08:00   INFO 20048 --- [0.0-8090-exec-3] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:42:36.894+08:00   INFO 20048 --- [0.0-8090-exec-2] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:42:38.791+08:00   INFO 20048 --- [0.0-8090-exec-1] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:42:39.030+08:00   INFO 20048 --- [.0-8090-exec-10] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:43:21.453+08:00   INFO 20048 --- [0.0-8090-exec-1] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:43:21.747+08:00   INFO 20048 --- [.0-8090-exec-10] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:43:35.737+08:00   INFO 20048 --- [0.0-8090-exec-1] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:43:36.010+08:00   INFO 20048 --- [.0-8090-exec-10] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:43:58.843+08:00   INFO 20048 --- [0.0-8090-exec-7] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（2 人）
+2026-12-22T19:43:59.119+08:00   INFO 20048 --- [0.0-8090-exec-5] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（1 人）
+2026-12-22T19:45:36.290+08:00   INFO 20048 --- [.0-8090-exec-10] com.chanyuan.service.RealtimeHub         : QA35_v13 加入房间 0001（2 人）
+2026-12-22T19:46:06.078+08:00   INFO 20048 --- [0.0-8090-exec-3] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（3 人）
+2026-12-22T19:46:06.379+08:00   INFO 20048 --- [0.0-8090-exec-6] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（2 人）
+2026-12-22T19:46:27.109+08:00   INFO 20048 --- [.0-8090-exec-10] com.chanyuan.service.RealtimeHub         : 验收观察器 加入房间 0001（3 人）
+2026-12-22T19:46:27.380+08:00   INFO 20048 --- [0.0-8090-exec-4] com.chanyuan.service.RealtimeHub         : 验收观察器 离开房间 夜航（2 人）
+2026-12-22T19:52:44.479+08:00   INFO 20048 --- [0.0-8090-exec-3] com.chanyuan.service.RealtimeHub         : QA_v13 离开房间 夜航（1 人）

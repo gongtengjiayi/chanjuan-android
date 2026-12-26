@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">婵娟</string>
+    <string name="brand_sub">但愿人长久，千里共婵娟</string>
+    <string name="entry_desc">输入名称与房间号，和同一房间里的人听同一首歌。</string>
+    <string name="server_hint">服务器地址，例如 http://192.168.1.10:8090</string>
+    <string name="name_hint">给自己起个名字</string>
+    <string name="room_hint">例如 1001</string>
+    <string name="join">进入房间</string>
+    <string name="menu_title">房间菜单</string>
+    <string name="history_title">加入过的房间</string>
+    <string name="history_clear">清空</string>
+    <string name="upload_songs">上传歌曲</string>
+    <string name="upload_zip">上传 ZIP</string>
+    <string name="change_code">改号</string>
+    <string name="send">发送</string>
+    <string name="chat_hint">说点什么…</string>
+    <string name="leave">离开房间</string>
+    <string name="playback_channel_name">婵娟正在播放</string>
+</resources>

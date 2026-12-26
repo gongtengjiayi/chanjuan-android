@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0b1322</color>
+    <color name="bg2">#101c30</color>
+    <color name="text">#f3efe6</color>
+    <color name="muted">#93a2bb</color>
+    <color name="gold">#e3bd7e</color>
+    <color name="gold2">#f4d8a4</color>
+    <color name="dark">#2a2035</color>
+    <color name="panel">#1a263c</color>
+    <color name="line">#33ffffff</color>
+    <color name="ic_launcher_background">#101c30</color>
+</resources>
